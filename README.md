@@ -1,7 +1,11 @@
 <p align="center">
   <img src="vibe-wire-wordmark.png" alt="Vibe Wire" width="360">
 </p>
-[![Support Vibe Wire on Ko-fi](https://img.shields.io/badge/Support_Vibe_Wire-Ko--fi-8054C8?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/vibewire)
+<p align="center">
+  <a href="https://ko-fi.com/vibewire">
+    <img src="https://img.shields.io/badge/Support_Vibe_Wire-Ko--fi-8054C8?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Support Vibe Wire on Ko-fi">
+  </a>
+</p>
 <p align="center">
   <strong>Play, organize, download, and edit your media in one Windows app.</strong><br>
   Free to download and use. Built with Avalonia and LibVLC.
