@@ -2,20 +2,21 @@
 
 ## Release files
 
-For a new installation or a manual upgrade, download **`VibeWire-<version>-windows-x64-setup.exe`** from the [public Stable release](https://github.com/oofitsnathaniel/vibewire/releases/latest). The other files serve these purposes.
+For a new installation or a manual upgrade, download **`VibeWire-<version>-windows-x64-setup.exe`** from the [public Stable release](https://github.com/oofitsnathaniel/vibewire/releases/latest). Online Setup downloads the components you select. Use **`VibeWire-<version>-windows-x64-offline-setup.exe`** to install without a network connection. Both offer the same free Complete, Lite, and Modular choices.
 
 | File | Purpose |
 | --- | --- |
+| `component-manifest.json` | Component versions, dependencies, GitHub download locations, sizes, and checksums. |
 | `RELEASE-NOTES.md` | The release notes included in the update workflow. The manifest includes their expected SHA-256. |
 | `SHA256SUMS.txt` | The expected SHA-256 fingerprints. Use it to compare the installer you downloaded with the published copy. |
 | `update-manifest-win-x64.json` | The Windows Stable updater’s metadata, including the release version, installer name, size, and SHA-256. |
 | `update-manifest-win-x64.json.sig` | The detached publisher signature for the manifest. The updater checks it with its built-in public key. |
 | GitHub’s **Source code (zip)** / **Source code (tar.gz)** | Automatic archives of the tagged repository. The 1.0.0 archives contain the README and wordmark. Use the setup executable to install Vibe Wire. |
 
-To compare a manual 1.0.0 download, open PowerShell in the folder that contains the installer and run:
+To compare a manual 1.7.0 download, open PowerShell in the folder that contains the installer and run:
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\VibeWire-1.0.0-windows-x64-setup.exe
+Get-FileHash -Algorithm SHA256 -LiteralPath .\VibeWire-1.7.0-windows-x64-setup.exe
 ```
 
 Compare the full hash with the installer line in `SHA256SUMS.txt` from the same release.
