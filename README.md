@@ -5,6 +5,8 @@
   <a href="https://ko-fi.com/vibewire">
     <img src="https://img.shields.io/badge/Support_Vibe_Wire-Ko--fi-8054C8?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Support Vibe Wire on Ko-fi">
   </a>
+  <br>
+<sub><em>Completely optional. Vibe Wire will always remain free.</em></sub>
 </p>
 <p align="center">
   <strong>Play, organize, download, and edit your media in one Windows app.</strong><br>
