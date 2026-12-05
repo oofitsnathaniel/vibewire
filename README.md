@@ -16,6 +16,7 @@
   <a href="https://github.com/oofitsnathaniel/vibewire/releases/download/v1.7.0/VibeWire-1.7.0-windows-x64-setup.exe"><strong>Download Vibe Wire 1.7.0 for Windows x64 (.exe)</strong></a><br>
   <a href="https://github.com/oofitsnathaniel/vibewire/releases/download/v1.7.0/VibeWire-1.7.0-windows-x64-offline-setup.exe">Download the offline installer</a><br>
   <a href="https://github.com/oofitsnathaniel/vibewire/releases/latest">Latest release</a> ·
+  <a href="https://oofitsnathaniel.github.io/vibewire-website/">Website</a> ·
   <a href="#screenshots">Screenshots</a> ·
   <a href="#privacy-and-security">Privacy &amp; security</a> ·
   <a href="https://github.com/oofitsnathaniel/vibewire/issues">Get help</a>
@@ -46,36 +47,27 @@ The installer currently lacks a Windows Authenticode signature. In-app updates v
 
 ## Screenshots
 
-Captured directly from **Vibe Wire 1.1.0** on Windows using demo media in an isolated profile. Click an image to view it at full size. These are authentic application captures, including the native video preview.
+Captured in **Vibe Wire 1.7.0 Complete Edition** on Windows with demonstration media. Select an image to see it at full size.
 
-| Simple Mode | Advanced Mode |
+| Simple Mode downloader | Advanced downloads |
 | --- | --- |
-| ![Compact Simple Mode downloader](screenshots/simple-1.1.0.png) | ![Advanced download workspace and navigation](screenshots/advanced-1.1.0.png) |
+| [![Simple Mode downloader](screenshots/1.7.0/simple-mode.png)](screenshots/1.7.0/simple-mode.png) | [![Advanced downloads](screenshots/1.7.0/advanced-downloads.png)](screenshots/1.7.0/advanced-downloads.png) |
 
-| Library & Player | Album browsing |
+| Album browsing and the playback bar | Now Playing with the audio Analyzer and album artwork |
 | --- | --- |
-| ![Combined library and player with local album artwork and fading audio controls](screenshots/media-player-1.1.0.png) | ![Album cover grid alongside Now Playing](screenshots/albums-1.1.0.png) |
+| [![Album browsing and the playback bar](screenshots/1.7.0/albums.png)](screenshots/1.7.0/albums.png) | [![Now Playing with the audio Analyzer and album artwork](screenshots/1.7.0/now-playing.png)](screenshots/1.7.0/now-playing.png) |
 
-| Clip Editor | Media Converter |
+| Video playback with a local demonstration clip | Clip Editor with video preview and thumbnail timeline |
 | --- | --- |
-| ![Video preview, thumbnail timeline, precise clip selections and export actions](screenshots/clip-editor-1.1.0.png) | ![Audio, video and image conversion workspace](screenshots/converter-1.1.0.png) |
+| [![Video playback with a local demonstration clip](screenshots/1.7.0/video-player.jpg)](screenshots/1.7.0/video-player.jpg) | [![Clip Editor with video preview and thumbnail timeline](screenshots/1.7.0/clip-editor.jpg)](screenshots/1.7.0/clip-editor.jpg) |
 
-<details>
-<summary><strong>Explore the themes and more screens</strong></summary>
-
-Dark is shown above. Choose a different look in **Settings → Appearance**.
-
-| Light | Halloween |
+| Media Converter | Light theme |
 | --- | --- |
-| ![Light theme with album covers and Now Playing](screenshots/theme-light-1.1.0.png) | ![Halloween theme with seasonal header and Happy Halloween greeting](screenshots/theme-halloween-1.1.0.png) |
+| [![Media Converter](screenshots/1.7.0/converter.png)](screenshots/1.7.0/converter.png) | [![Light theme](screenshots/1.7.0/theme-light.png)](screenshots/1.7.0/theme-light.png) |
 
-| Christmas | Task Monitor |
+| Halloween theme | Christmas theme |
 | --- | --- |
-| ![Christmas theme with seasonal header and Merry Christmas greeting](screenshots/theme-christmas-1.1.0.png) | ![Task Monitor queue and log areas](screenshots/task-monitor-1.1.0.png) |
-
-</details>
-
-Artwork is from the public-domain demo collection. [See artwork credits](THIRD-PARTY-NOTICES.md#artwork-and-metadata).
+| [![Halloween theme](screenshots/1.7.0/theme-halloween.png)](screenshots/1.7.0/theme-halloween.png) | [![Christmas theme](screenshots/1.7.0/theme-christmas.png)](screenshots/1.7.0/theme-christmas.png) |
 
 ## Privacy and security
 
