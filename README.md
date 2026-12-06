@@ -2,6 +2,9 @@
   <img src="vibe-wire-wordmark.png" alt="Vibe Wire" width="360">
 </p>
 <p align="center">
+  <strong><em>Vibe coded. Vibe driven. Always free.</em></strong>
+</p>
+<p align="center">
   <a href="https://ko-fi.com/vibewire">
     <img src="https://img.shields.io/badge/Support_Vibe_Wire-Ko--fi-8054C8?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Support Vibe Wire on Ko-fi">
   </a>
@@ -68,6 +71,20 @@ Captured in **Vibe Wire 1.7.0 Complete Edition** on Windows with demonstration m
 | Halloween theme | Christmas theme |
 | --- | --- |
 | [![Halloween theme](screenshots/1.7.0/theme-halloween.png)](screenshots/1.7.0/theme-halloween.png) | [![Christmas theme](screenshots/1.7.0/theme-christmas.png)](screenshots/1.7.0/theme-christmas.png) |
+
+## Development Transparency
+
+Vibe Wire is a human-directed, AI-assisted passion project.
+The name itself originated from vibe coding, which is how
+this entire project began.
+
+I develop Vibe Wire because I genuinely enjoy working on
+it, experimenting with new ideas, and sharing what I create.
+
+I respect everyone's opinions regarding AI-assisted
+development and welcome both positive and negative feedback.
+
+No subscriptions. No paywalls. Just vibes. 💜
 
 ## Privacy and security
 
